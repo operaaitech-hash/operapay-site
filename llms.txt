@@ -1,0 +1,40 @@
+# Opera Pay
+
+> Opera Pay introduces businesses to specialist banking and payment providers. It is not a bank, an electronic money institution or a payment institution, and it does not hold client funds. Trading name of Opera AI Limited, company 16422655. https://operapay.io/
+
+## Pages
+
+- [Opera Pay](https://operapay.io/): Introductions to specialist banking and payment providers for businesses. Opera Pay is an introducer, not a bank or a payment provider.
+- [About Opera Pay](https://operapay.io/about/): Who Opera Pay is, how it works as an introducer, and what it is not.
+- [Solutions](https://operapay.io/solutions/): The banking and payment services businesses ask about. Each is provided by a third-party firm under its own licence.
+- [Discuss your requirements](https://operapay.io/contact/): Enquiry form: tell Opera Pay what your business needs from its banking or payments.
+- [Introducer disclosure](https://operapay.io/legal/introducer-disclosure/): How Opera Pay's introductions work and how Opera Pay may be paid by partners or providers.
+- [Regulatory disclosure](https://operapay.io/legal/regulatory-disclosure/): What Opera Pay is and is not: not a bank, not an e-money or payment institution, not authorised by the FCA.
+
+## Guides
+
+- [Business banking and payments, explained](https://operapay.io/guides/): Index of every guide below.
+- [How an Opera Pay Introduction Works, Step by Step](https://operapay.io/features/how-an-introduction-works/): What happens when you ask Opera Pay for an introduction to a banking or payment provider, what you share, who decides and how Opera Pay is paid.
+- [Is Opera Pay a Bank? What It Does, and What It Does Not Do](https://operapay.io/features/what-opera-pay-does-and-does-not-do/): Opera Pay is not a bank, an e-money institution or a payment institution. It introduces businesses to providers. Here is exactly where the line sits.
+- [UK Card Processing Fees Compared, December 2026](https://operapay.io/compare/card-processing-fees-uk/): Published UK card rates from Stripe, Square, SumUp, Zettle and PayPal, checked 10 December 2026, plus interchange caps and the extra fees to look for.
+- [EMI vs Bank: 8 Differences for Business Accounts](https://operapay.io/compare/emi-vs-bank/): A bank holds FSCS-covered deposits up to £120,000 and can lend; an EMI safeguards e-money, pays no interest and lends only with a payment. 8 differences.
+- [Bacs vs Faster Payments vs CHAPS: Limits and Fees](https://operapay.io/compare/faster-payments-vs-chaps-vs-bacs/): Bacs takes 3 working days; Faster Payments is real time up to your bank's limit (scheme cap £1m); CHAPS lands same day with no cap. Cut-offs and fees.
+- [Merchant Account vs Payment Gateway: Do You Need Both?](https://operapay.io/compare/merchant-account-vs-payment-gateway/): Online, yes. A gateway captures card details and a merchant account settles the money, often both from one provider. Where processors fit, per the PSR.
+- [SEPA vs SWIFT for UK Businesses Sending Euros and Beyond](https://operapay.io/compare/sepa-vs-swift/): When a UK business uses SEPA or SWIFT, how fast each is, what charge codes mean and what the EU instant payments rules change. As at 10 December 2026.
+- [Business Foreign Exchange Explained for UK Companies](https://operapay.io/guides/business-foreign-exchange-explained/): How business FX is priced, what mid-market rate and spread mean, spot and forward deals, HMRC rates for VAT and customs, and how to compare quotes.
+- [How Long Do Card Payments Take to Settle in the UK?](https://operapay.io/guides/card-payment-settlement-times/): How card payments move from authorisation to payout, standard UK payout times from Stripe, Square, SumUp and Zettle, reserves and reconciliation.
+- [What Is a Chargeback? How It Works for UK Businesses](https://operapay.io/guides/chargebacks-explained/): How a card chargeback works step by step, the time limits, what it costs a UK merchant, how it differs from Section 75, and how to respond or prevent one.
+- [Confirmation of Payee and APP Fraud for Businesses](https://operapay.io/guides/confirmation-of-payee-and-app-fraud/): How Confirmation of Payee works on business accounts, which firms must offer it, the £85,000 APP fraud reimbursement rules and who they cover.
+- [Is My Business Bank Account FSCS Protected?](https://operapay.io/guides/fscs-protection-business-accounts/): The FSCS limit for business deposits rose to £120,000 on 1 December 2025. Who is eligible, how the per-licence rule works and what is not covered.
+- [High Risk Merchant Accounts in the UK Explained](https://operapay.io/guides/high-risk-merchant-accounts/): What makes a UK business high risk to a card acquirer, how Visa and Mastercard monitor chargebacks, how reserves and pricing work, and what to prepare.
+- [How to Check if a Company Is FCA Authorised](https://operapay.io/guides/how-to-check-a-firm-on-the-fca-register/): Use the FCA Register or Firm Checker to confirm a firm's status, permissions and contact details, spot clone firms and check a bank with the PRA.
+- [How to Open a UK Business Bank Account: 6 Steps](https://operapay.io/guides/how-to-open-a-business-bank-account-uk/): Open a UK business account in 6 steps: check you qualify, pick a provider, update Companies House, gather ID and company papers, apply, answer the checks.
+- [What Is KYB? Know Your Business Checks Explained](https://operapay.io/guides/kyb-checks-explained/): KYB is the due diligence a provider runs on a business customer under the Money Laundering Regulations 2017. What it covers and what to prepare.
+- [Named IBAN for Business: What It Means and What to Check](https://operapay.io/guides/named-iban-for-business/): What a named IBAN is, how it differs from a virtual or pooled IBAN, why EU payee checks make the name matter, and six questions to ask a provider.
+- [How Can a UK Business Receive Euro Payments? Options and Costs](https://operapay.io/guides/receive-euro-payments-uk-business/): The ways a UK business can be paid in euros, what to put on the invoice, what UK banks charge to receive, and how EU payee name checks affect you.
+- [What Is Safeguarding? How E-Money Firms Protect Your Funds](https://operapay.io/guides/safeguarding-explained/): How e-money and payment institutions must protect customer funds, what happens if one fails, and what changed under the FCA rules from 7 May 2026.
+- [Why Business Bank Accounts Get Closed and What to Do](https://operapay.io/guides/why-business-bank-accounts-get-closed/): Why UK providers close business accounts, the 90 day notice and reasons rules from 28 April 2026, Ombudsman eligibility, and what to do first.
+- [International Payments for UK Importers and Exporters](https://operapay.io/for/importers-and-exporters/): How UK importers and exporters pay and get paid abroad, manage currency timing, use trade payment methods and why providers ask about goods and countries.
+- [Payment Options for Online Retailers in the UK](https://operapay.io/for/online-retailers/): How UK online retailers take payments. Gateways and merchant accounts, settlement, chargebacks, selling abroad, SCA rules and a second provider.
+- [Safeguarding and Operating Accounts for Payment Firms](https://operapay.io/for/payment-companies/): What EMIs, payment institutions and PSPs need from a safeguarding account and an operating account, why banks are selective and what they ask.
+- [UK Business Bank Accounts for Non-Resident Directors](https://operapay.io/for/uk-companies-with-overseas-directors/): Why UK companies run or owned from abroad find it hard to open an account, what providers ask, Companies House ID checks, and tax points.

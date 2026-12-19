@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+Disallow: /go/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /go/
+User-agent: ClaudeBot
+Allow: /
+Disallow: /go/
+User-agent: PerplexityBot
+Allow: /
+Disallow: /go/
+User-agent: Google-Extended
+Allow: /
+Disallow: /go/
+
+Sitemap: https://operapay.io/sitemap.xml
